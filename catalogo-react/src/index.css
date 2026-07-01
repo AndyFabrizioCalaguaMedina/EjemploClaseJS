@@ -1,0 +1,13 @@
+/* src/index.css */
+body {
+background: #f7f7f8;
+}
+.nav-link.active {
+border-bottom: 2px solid #d50032;
+}
+.card {
+transition: transform 0.2s ease;
+}
+.card:hover {
+transform: translateY(-3px);
+}

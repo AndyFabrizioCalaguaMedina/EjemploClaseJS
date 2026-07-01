@@ -1,0 +1,40 @@
+{
+  "courses": [
+    {
+      "id": "1",
+      "name": "React básico",
+      "level": "Básico",
+      "price": 120,
+      "available": true
+    },
+    {
+      "id": "2",
+      "name": "Hooks prácticos",
+      "level": "Intermedio",
+      "price": 150,
+      "available": true
+    },
+    {
+      "id": "3",
+      "name": "REST con React",
+      "level": "Intermedio",
+      "price": 180,
+      "available": false
+    },
+    {
+      "name": "Marco de desarrollo web",
+      "level": "Básico",
+      "price": 250,
+      "available": true,
+      "id": "zxzm-sK0ySw"
+    },
+    {
+      "name": "Introducción a la vida universitaria ",
+      "level": "Básico",
+      "price": 130,
+      "available": true,
+      "id": "3Lm3AyDpGxc"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
